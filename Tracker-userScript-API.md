@@ -80,7 +80,7 @@ function | callback| The callback parameter should be a function that looks like
 When user search something call event "search", with details {query: string}. Function must return Promise with Result object.
 
 ## API_request
-Returns **Response**
+Returns Promise with **Response**
 
 Type | Properties | Description
 --- | --- | ---
