@@ -12,11 +12,11 @@
 
 * API_sanitizeHtml(string html)
 
-* API_getDom(string html)
-
 * API_deSanitizeHtml(string html)
 
-* API_normalizeUrl(string relativeUrl)
+* API_getDom(string html)
+
+* API_normalizeUrl(string pageUrl, string relativeUrl)
 
 # Types
 
@@ -85,3 +85,41 @@ Returns Promise with **Response**
 Type | Properties | Description
 --- | --- | ---
 Request | details  | Request details
+
+## API_sanitizeHtml
+Sanitize links, scripts, events and other.
+
+Returns string
+
+Type | Properties | Description
+--- | --- | ---
+string | html  | Html string
+
+## API_deSanitizeHtml
+DeSanitize links, scripts, events and other.
+
+Returns string
+
+Type | Properties | Description
+--- | --- | ---
+string | html  | Html string
+
+## API_getDom
+Parse HTML string
+
+Returns DocumentFragment
+
+Type | Properties | Description
+--- | --- | ---
+string | html  | Html string
+
+## API_normalizeUrl
+Convert url to absolute url
+
+Returns DocumentFragment
+
+Type | Properties | Description
+--- | --- | ---
+string | pageUrl | Page url
+string | relativeUrl | Relative url
+
