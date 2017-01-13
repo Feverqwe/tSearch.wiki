@@ -1,5 +1,3 @@
-# UserScript Header
-
 * @name
 * @version
 * @author
