@@ -80,6 +80,8 @@ function | callback| The callback parameter should be a function that looks like
 When user search something call event "search", with details {query: string}. Function must return Promise with Result object.
 
 ## API_request
+API_request(object details)
+
 Returns Promise with **Response**
 
 Type | Properties | Description
@@ -87,6 +89,8 @@ Type | Properties | Description
 Request | details  | Request details
 
 ## API_sanitizeHtml
+API_sanitizeHtml(string html)
+
 Sanitize links, scripts, events and other.
 
 Returns string
@@ -96,6 +100,8 @@ Type | Properties | Description
 string | html  | Html string
 
 ## API_deSanitizeHtml
+API_deSanitizeHtml(string html)
+
 DeSanitize links, scripts, events and other.
 
 Returns string
@@ -105,6 +111,8 @@ Type | Properties | Description
 string | html  | Html string
 
 ## API_getDom
+API_getDom(string html)
+
 Parse HTML string
 
 Returns DocumentFragment
@@ -114,9 +122,11 @@ Type | Properties | Description
 string | html  | Html string
 
 ## API_normalizeUrl
+API_normalizeUrl(string pageUrl, string relativeUrl)
+
 Convert url to absolute url
 
-Returns DocumentFragment
+Returns string
 
 Type | Properties | Description
 --- | --- | ---
