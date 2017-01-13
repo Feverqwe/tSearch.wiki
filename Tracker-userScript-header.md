@@ -1,16 +1,16 @@
-* @name
-* @version
-* @author
-* @description
-* @homepageURL
-* @trackerURL
-* @icon
-* @icon64
-* @updateURL
-* @downloadURL
-* @supportURL
-* @require
-* @connect
+* [@name](#name)
+* [@version](#version)
+* [@author](#author)
+* [@description](#description)
+* [@homepageURL](#homepageURL)
+* [@trackerURL](#trackerURL)
+* [@icon](#icon)
+* [@icon64](#icon64)
+* [@updateURL](#updateURL)
+* [@downloadURL](#downloadURL)
+* [@supportURL](#supportURL)
+* [@require](#require)
+* [@connect](#connect)
 
 ## @name
 The name of the tracker.
