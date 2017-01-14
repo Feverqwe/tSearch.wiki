@@ -1,6 +1,43 @@
 ## About
 exKit - Tools that allow easy create new trackers. To enable this feature, you need to add "@require exKit" in meta.
 
+## SelectorHeader
+Type | Properties | Description
+--- | --- | ---
+function | (optional) <br> selectorName | Call then match selector <br> function selectorName({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node), item: Selector, key: key} details, [value])
+
+## TorrentSelectorHandlers 
+Type | Properties | Description
+--- | --- | ---
+SelectorHeader | (optional) <br> title | Call then match title 
+SelectorHeader | (optional) <br> url | Call then match url 
+SelectorHeader | (optional) <br> categoryTitle | Call then match categoryTitle 
+SelectorHeader | (optional) <br> categoryUrl | Call then match categoryUrl 
+SelectorHeader | (optional) <br> size | Call then match size 
+SelectorHeader | (optional) <br> downloadUrl | Call then match downloadUrl 
+SelectorHeader | (optional) <br> seed | Call then match seed
+SelectorHeader | (optional) <br> peer | Call then match peer
+SelectorHeader | (optional) <br> date | Call then match date 
+
+## TorrentSelector
+Type | Properties | Description
+--- | --- | ---
+Selector | title | Torrent title selector
+Selector | url | Torrent url selector
+Selector | (optional) <br> categoryTitle | Category title selector
+Selector | (optional) <br> categoryUrl | Category url selector
+Selector | (optional) <br> size | Torrent size selector
+Selector | (optional) <br> downloadUrl | Download url selector
+Selector | (optional) <br> seed | Seed selector
+Selector | (optional) <br> peer | Peer selector
+Selector | (optional) <br> date | Date selector
+
+## Selector
+Type | Properties | Description
+--- | --- | ---
+string | selector | Selector <br> $(Node).find('selector')
+string | (optional) <br> attr | Attribute <br> $(Node).find('selector').attr('attr')
+
 ## Search 
 Type | Properties | Description
 --- | --- | ---
