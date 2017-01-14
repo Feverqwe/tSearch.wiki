@@ -14,12 +14,12 @@ string | (Optional) <br> requestData | Querystring, where %search% replaced to q
 string | (Optional) <br> requestMimeType | Request mime type
 string | listItemSelector | Selector for rows in table
 Array | listItemSplice | Skit rows from top and bottom [{number} top, {number} bottom]
-function | onBeforeRequest({tracker: Tracker, query: string} details) | Call before request
-function | onAfterRequest({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string} details) | Call after request
-function | onBeforeDomParse({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string} details) | Call before dom parse
-function | onAfterDomParse({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment)} details) | Call after dom parse
+function | onBeforeRequest | Call before request <br> function onBeforeRequest({tracker: Tracker, query: string} details)
+function | onAfterRequest | Call after request <br> function onAfterRequest({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string} details)
+function | onBeforeDomParse | Call before dom parse <br> function onBeforeDomParse ({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string} details)
+function | onAfterDomParse | Call after dom parse <br> function onAfterDomParse({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment)} details)
 TorrentSelector | torrentSelector | Object with torrent rows
-function | onGetListItem({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node)} details) | Call when match torrentSelector 
+function | onGetListItem | Call when match torrentSelector <br> function onGetListItem({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node)} details)
 TorrentSelectorHandlers | onGetValue | Call when some TorrentSelector is matched
 TorrentSelectorHandlers | onSelectorIsNotFound | Call when some TorrentSelector is not found
 TorrentSelectorHandlers | onEmptySelectorValue | Call when TorrentSelector value is empty
