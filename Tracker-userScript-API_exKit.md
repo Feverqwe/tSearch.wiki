@@ -6,7 +6,7 @@ Type | Properties | Description
 --- | --- | ---
 function | (optional) <br> selectorName | Call then match selector <br> function selectorName({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node), item: Selector, key: key} details, [value])
 
-## TorrentSelectorHandlers 
+## SelectorHandlers 
 Type | Properties | Description
 --- | --- | ---
 SelectorHeader | (optional) <br> title | Call then match title 
@@ -57,9 +57,9 @@ function | (optional) <br> onBeforeDomParse | Call before dom parse <br> functio
 function | (optional) <br> onAfterDomParse | Call after dom parse <br> function onAfterDomParse({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment)} details)
 TorrentSelector | torrentSelector | Object with torrent rows
 function | (optional) <br> onGetListItem | Call when match torrentSelector <br> function onGetListItem({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node)} details)
-TorrentSelectorHandlers | (optional) <br> onGetValue | Call when some TorrentSelector is matched
-TorrentSelectorHandlers | (optional) <br> onSelectorIsNotFound | Call when some TorrentSelector is not found
-TorrentSelectorHandlers | (optional) <br> onEmptySelectorValue | Call when TorrentSelector value is empty
+SelectorHandlers | (optional) <br> onGetValue | Call when some TorrentSelector is matched
+SelectorHandlers | (optional) <br> onSelectorIsNotFound | Call when some TorrentSelector is not found
+SelectorHandlers | (optional) <br> onEmptySelectorValue | Call when TorrentSelector value is empty
 
 ## Code
 Type | Properties | Description
