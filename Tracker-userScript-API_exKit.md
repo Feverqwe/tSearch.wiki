@@ -2,13 +2,13 @@
 exKit - Tools that allow easy create new trackers. To enable this feature, you need to add "@require exKit" in meta.
 
 ## SelectorHeader
+Returns value
+
 Type | Properties | Description
 --- | --- | ---
 function | (optional) <br> selectorName | Call then match selector <br> function selectorName({tracker: Tracker, query: string, data: string, responseUrl: string, requestUrl: string, $dom: $(DocumentFragment), $node: $(Node), item: Selector, key: key} details, [value])
 
 ## SelectorHandlers 
-Returns value
-
 Type | Properties | Description
 --- | --- | ---
 SelectorHeader | (optional) <br> title | Call then match title 
