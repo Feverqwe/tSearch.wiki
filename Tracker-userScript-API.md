@@ -10,13 +10,11 @@
 
 * API_request(object details)
 
-* API_sanitizeHtml(string html)
+* API_getDoc(string html, string pageUrl)
 
-* API_deSanitizeHtml(string html)
+* API_normalizeUrl(string pageUrl, string url)
 
-* API_getDom(string html)
-
-* API_normalizeUrl(string pageUrl, string relativeUrl)
+* API_getInfo()
 
 # Types
 
@@ -36,8 +34,8 @@ string | title | Torrent title
 string | url | Torrent url
 number | (optional) <br> size | Size
 string | (optional) <br> downloadUrl | Donwload url
-number | (optional) <br> seed | Seeds
-number | (optional) <br> peer | Peers
+number | (optional) <br> seeds | Seeds
+number | (optional) <br> peers | Peers
 number | (optional) <br> date | Date format unix timestamp
 
 
@@ -45,25 +43,26 @@ number | (optional) <br> date | Date format unix timestamp
 Type | Properties | Description
 --- | --- | ---
 string | event  | Event name
-* | *  | Any other fields
+\* | *  | Any other fields
 
 ## Request 
 Type | Properties | Description
 --- | --- | ---
 string | url | Url
 string | (optional) <br> method | Method
-string or Object | (optional) <br> data | Query string or object with params or request body
-Object | (optional) <br> headers | Headers, key value object
+string or Object | (optional) <br> query | Query string or object with params or request body
+string or Object | (optional) <br> body | Query string or object with params or request body
+Object | (optional) <br> headers | Headers, array or key value object
 boolean | (optional) <br> json | JSON.parse response body
-number | (optional) <br> timeout | Timeout
-string | (optional) <br> mimeType | Mime type
+string | (optional) <br> charset | Charset
+string | (optional) <br> originUrl | Origin url, for proxy option
 
 ## Response
 Type | Properties | Description
 --- | --- | ---
+string | url | Response url
 number | statusCode | Status code
 string | statusText | Status text
-string | url | Response url
 Object | headers | Response headers {key: value}
 string | body | Response body
 
@@ -88,41 +87,20 @@ Type | Properties | Description
 --- | --- | ---
 Request | details  | Request details
 
-## API_sanitizeHtml
-API_sanitizeHtml(string html)
-
-Sanitize links, scripts, events and other.
-
-Returns string
-
-Type | Properties | Description
---- | --- | ---
-string | html  | Html string
-
-## API_deSanitizeHtml
-API_deSanitizeHtml(string html)
-
-DeSanitize links, scripts, events and other.
-
-Returns string
-
-Type | Properties | Description
---- | --- | ---
-string | html  | Html string
-
-## API_getDom
-API_getDom(string html)
+## API_getDoc
+API_getDoc(string html, string pageUrl)
 
 Parse HTML string
 
-Returns DocumentFragment
+Returns Document
 
 Type | Properties | Description
 --- | --- | ---
 string | html  | Html string
+string | pageUrl | Will used as base url
 
 ## API_normalizeUrl
-API_normalizeUrl(string pageUrl, string relativeUrl)
+API_normalizeUrl(string pageUrl, string pageUrl)
 
 Convert url to absolute url
 
@@ -131,5 +109,12 @@ Returns string
 Type | Properties | Description
 --- | --- | ---
 string | pageUrl | Page url
-string | relativeUrl | Relative url
+string | pageUrl | Will used as base url
+
+## API_getInfo
+API_getInfo()
+
+Object with some information, like locale
+
+Returns Object
 
