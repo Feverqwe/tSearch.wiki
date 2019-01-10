@@ -108,8 +108,8 @@ Returns string
 
 Type | Properties | Description
 --- | --- | ---
-string | pageUrl | Page url
 string | pageUrl | Will used as base url
+string | url | Any url
 
 ## API_getInfo
 API_getInfo()
